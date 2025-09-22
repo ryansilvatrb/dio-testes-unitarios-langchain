@@ -1,0 +1,17 @@
+# Core
+fastapi==0.115.0
+uvicorn==0.30.6
+python-dotenv==1.0.1
+
+# LangChain + OpenAI
+langchain==0.2.12
+langchain-openai==0.1.8
+openai==1.35.13
+
+# Dependências científicas (compatíveis com Python 3.13 via nightly wheels)
+--extra-index-url https://pypi.anaconda.org/scientific-python-nightly-wheels/simple
+numpy --pre
+pandas --pre
+
+# Testes
+pytest==8.3.2
